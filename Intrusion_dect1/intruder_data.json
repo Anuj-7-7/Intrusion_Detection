@@ -1,0 +1,92 @@
+{
+    "52": {
+        "class_name": "Unknown",
+        "image_screenshot_url": "intruder_52.png",
+        "direction": "Outward",
+        "timestamp": "2025-04-29 15:05:53",
+        "tracking_id": 52,
+        "confidence_score": 0.3291305601596832,
+        "camera_no": 0
+    },
+    "54": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_54.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:05:54",
+        "tracking_id": 54,
+        "confidence_score": 0.8267534971237183,
+        "camera_no": 0
+    },
+    "57": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_57.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:06:10",
+        "tracking_id": 57,
+        "confidence_score": 0.7748849987983704,
+        "camera_no": 0
+    },
+    "63": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_63.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:05:59",
+        "tracking_id": 63,
+        "confidence_score": 0.7223366498947144,
+        "camera_no": 0
+    },
+    "72": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_72.png",
+        "direction": "Stationary",
+        "timestamp": "2025-04-29 15:06:13",
+        "tracking_id": 72,
+        "confidence_score": 0.3839651644229889,
+        "camera_no": 0
+    },
+    "71": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_71.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:06:13",
+        "tracking_id": 71,
+        "confidence_score": 0.7395374178886414,
+        "camera_no": 0
+    },
+    "75": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_75.png",
+        "direction": "Outward",
+        "timestamp": "2025-04-29 15:06:33",
+        "tracking_id": 75,
+        "confidence_score": 0.9409408569335938,
+        "camera_no": 0
+    },
+    "77": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_77.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:06:38",
+        "tracking_id": 77,
+        "confidence_score": 0.26408258080482483,
+        "camera_no": 0
+    },
+    "84": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_84.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:06:20",
+        "tracking_id": 84,
+        "confidence_score": 0.665659487247467,
+        "camera_no": 0
+    },
+    "113": {
+        "class_name": "Person",
+        "image_screenshot_url": "intruder_113.png",
+        "direction": "Inward",
+        "timestamp": "2025-04-29 15:06:52",
+        "tracking_id": 113,
+        "confidence_score": 0.9448127746582031,
+        "camera_no": 0
+    }
+}
